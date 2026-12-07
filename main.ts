@@ -14,6 +14,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // needs-a-human family; the roadmap reversal is a single sharp turn):
 // "Give it one job and it forms a committee of itself, votes unanimously,
 // and still asks you what to do."
+/*
+ * R4 note (2026-12-07): this file was revised in the finisher session; ENTRY and gate unchanged from the R3-reviewed version; only this note was added.
+ */
 const LINE =
   "The agent's roadmap says version two fixes everything, which is convenient, because version one fixed nothing.";
 
